@@ -1,1 +1,1 @@
-Naziv tima: SwitchPoint
+SwitchPoint
