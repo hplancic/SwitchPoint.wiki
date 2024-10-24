@@ -20,8 +20,5 @@ Tim:
 Nastavnik: Vlado Sruk
 
 
-SwitchPoint
-
-
 
 
