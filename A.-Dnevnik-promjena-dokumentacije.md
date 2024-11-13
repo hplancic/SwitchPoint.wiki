@@ -1,16 +1,16 @@
 |          REV                         | Opis promjene/dodatka    |             Autori                |      Datum               | 
 |          ---------------             |  ----------------------  |   ---------------------------     | -----------------------  | 
-|             0.1                      |  Napravljen predložak    |   Haris Plančić                   |        17.10.2024.       | 
-|             0.2                      |  Napisan i napravljen  **HOME**   |   Zvonko Čagalj                   |        18.10.2024.        | 
-|             0.3                      |  Napisan i napravljen **Opis grupe** te dodane ostale stranice na wikiju |    Haris Plančić                  |         19.10.2024.       | 
-|             0.4                      |  Ukratko napisana **Analiza zahtjeva**|     Haris Plančić                 |    25.10.2024 .           | 
-|             0.5                      |  Napravljeni dijagrami obrazaca uporabe i sekvencijski dijagrami |   Zvonko Čagalj                  |    30.10.2024.             | 
-|             0.6                      |  detaljnije opisana stranica analiza zahtjeva                         |             Zvonko Čagalj                      |          2.11.2024.                | 
-|             0.7                      |    Revizija Home stranice                      |        Haris Plančić                           |    3.11.2024.                      | 
-|             0.8                     |  Detaljno obrađeni obrasci uporabe i napisana stranica  **Specifikacija programske potpore**                       |       Haris Plančić               |       6.11.2024          | 
-|             0.9                      |   Dovršena stranica **Opis grupe**, te uređeni dijagrami obrasaca uporabe i skevencijski dijagrami                      |    Haris Plančić i Zvonko Čagalj  |    9.11.2024.             | 
-|             0.9.1                      |    Dovršena stranica **Analiza zahtjeva**  sa svim funkcionalnostima                    |    Haris Plančić i Zvonko Čagalj  |     10.11.2024           | 
-|             0.9.2                      |  Napravljena i dovršena stranica Arhitektura i dizajn sustava, te dovršavanje stranice Specifikacija programske potpore |  Zvonko Čagalj i Haris Plančić                                 |          13.11.2024                | 
+|             0.1                      |  Napravljen predložak    |   Haris Plančić                   |        17. 10. 2024.       | 
+|             0.2                      |  Napisan i napravljen  **HOME**   |   Zvonko Čagalj                   |        18. 10. 2024.        | 
+|             0.3                      |  Napisan i napravljen **Opis grupe** te dodane ostale stranice na wikiju |    Haris Plančić                  |         19. 10. 2024.       | 
+|             0.4                      |  Ukratko napisana **Analiza zahtjeva**|     Haris Plančić                 |    25. 10. 2024.           | 
+|             0.5                      |  Napravljeni dijagrami obrazaca uporabe i sekvencijski dijagrami |   Zvonko Čagalj                  |         30. 10. 2024.             | 
+|             0.6                      |  detaljnije opisana stranica analiza zahtjeva                         |             Zvonko Čagalj                      |          2. 11. 2024.                | 
+|             0.7                      |    Revizija Home stranice                      |        Haris Plančić                           |                      3. 11. 2024.                      | 
+|             0.8                     |  Detaljno obrađeni obrasci uporabe i napisana stranica  **Specifikacija programske potpore**                       |       Haris Plančić               |       6. 11. 2024.          | 
+|             0.9                      |   Dovršena stranica **Opis grupe**, te uređeni dijagrami obrazaca uporabe i sekvencijski dijagrami                      |    Haris Plančić i Zvonko Čagalj  |    9. 11. 2024.             | 
+|             0.9.1                      |    Dovršena stranica **Analiza zahtjeva**  sa svim funkcionalnostima                    |    Haris Plančić i Zvonko Čagalj  |     10. 11. 2024.           | 
+|             0.9.2                      |  Napravljena i dovršena stranica Arhitektura i dizajn sustava, te dovršavanje stranice Specifikacija programske potpore |  Zvonko Čagalj i Haris Plančić                                 |          13. 11. 2024.                | 
 |             1                      |                          |                                   |                          | 
 |             1.3                      |                          |                                   |                          | 
 |             1.4                      |                          |                                   |                          | 
