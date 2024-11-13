@@ -9,8 +9,8 @@
 |             0.7                      |    Revizija Home stranice                      |        Haris Plančić                           |    3.11.2024.                      | 
 |             0.8                     |  Detaljno obrađeni obrasci uporabe i napisana stranica  **Specifikacija programske potpore**                       |       Haris Plančić               |       6.11.2024          | 
 |             0.9                      |   Dovršena stranica **Opis grupe**, te uređeni dijagrami obrasaca uporabe i skevencijski dijagrami                      |    Haris Plančić i Zvonko Čagalj  |    9.11.2024.             | 
-|             1.0                      |    Dovršena stranica **Analiza zahtjeva**  sa svim funkcionalnostima                    |    Haris Plančić i Zvonko Čagalj  |     10.11.2024           | 
-|             1.1                      |                          |                                   |                          | 
-|             1.2                      |                          |                                   |                          | 
+|             0.9.1                      |    Dovršena stranica **Analiza zahtjeva**  sa svim funkcionalnostima                    |    Haris Plančić i Zvonko Čagalj  |     10.11.2024           | 
+|             0.9.2                      |  Napravljena i dovršena stranica Arhitektura i dizajn sustava |  Zvonko Čagalj i Haris Plančić                                 |          13.11.2024                | 
+|             1                      |                          |                                   |                          | 
 |             1.3                      |                          |                                   |                          | 
 |             1.4                      |                          |                                   |                          | 
