@@ -12,5 +12,4 @@
 |             0.9.1                      |    Dovršena stranica **Analiza zahtjeva**  sa svim funkcionalnostima                    |    Haris Plančić i Zvonko Čagalj  |     10. 11. 2024.           | 
 |             0.9.2                      |  Napravljena i dovršena stranica Arhitektura i dizajn sustava, te dovršavanje stranice Specifikacija programske potpore |  Zvonko Čagalj i Haris Plančić                                 |          13. 11. 2024.                | 
 |             0.9.3                      |  Završena stranica **Specifikacija programske potpore** te ispravljene pravopisne greške na stranicama **Analiza zahtjeva** i **Prikaz aktivnosti grupe**                   |    Haris Plančić                               |   13. 11. 2024.                       | 
-|             1.3                      |                          |                                   |                          | 
-|             1.4                      |                          |                                   |                          | 
+|             1.0                      |                          |                                   |                          | 
