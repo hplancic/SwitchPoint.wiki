@@ -35,7 +35,7 @@
               1.  Detaljno objašnjenje korištenja Git sustava kako bi svi članovi mogli učinkovito raditi na projektu i surađivati.
     - Rasprava o kratkoročnim ciljevima projekta
     - Postavljanje ciljeva projekta do prve revizije<br/>
-              1. autentifikacija korisnika koristeći OAuth 2.0 protokol<br/>
+              1.  autentifikacija korisnika koristeći OAuth 2.0 protokol<br/>
               2.  izrada početne stranice<br/>
               3.  uspostaviti uloge administratora te registriranih i neregistriranim korisnika<br/>
               4.  pokušati postaviti prototip stranice na neki poslužitelj<br/>
@@ -166,6 +166,28 @@ Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Mark
 
 * 2.Spajanje Backenda i Frontenda, te upogonjenje web-aplikacije
    - Detaljna razrada klasa u backendu i frontendu
+
+### 9. sastanak <br/>
+* **Datum**: 15. studeni 2024. <br/>
+* **Prisustvovali**: Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Marko Subašić, Filip Crnoja <br/>
+* **Teme sastanka**:
+     - Manje preinake/popravci na aplikaciji prije deploymenta za prvo ocjenjivanje
+***
+-------------------------------------------- **10. SASTANAK DOPISATI**--------------------------------------------------------
+### 10. sastanak <br/>
+* **Datum**: 13. prosinca 2024. <br/>
+* **Prisustvovali**: Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Marko Subašić, Filip Crnoja <br/>
+* **Teme sastanka**:
+       
+***
+-----------------------------------------------------------------------------------------------------------------------------
+### 11. sastanak <br/>
+* **Datum**: 10. siječnja 2025. <br/>
+* **Prisustvovali**: Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Marko Subašić, Filip Crnoja <br/>
+* **Teme sastanka**:
+     - Pregled funkcionalnosti koje su članovi tima samostalno razvili tijekom blagdana.
+     - Planiranje i raspodjela zadataka za dovršiti prije predaje alfa verzije aplikacije.
+***
 
 
 
