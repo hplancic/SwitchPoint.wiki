@@ -15,4 +15,4 @@
 |             1.0                      |   Pregledavanje i dodatno uređivanje wiki-ja                       |  Zvonko Čagalj                                 |    15.11.2024                      | 
 |             1.1                    |   Stvoren predložak za pisanje dokumentacije po novim/dodatnim smjernicama profesora Sruka                      |  Haris Plančić                               |   9.1.2025                      | 
 |             1.1.1                    |   Uređena 8. stranica: Upute za puštanje u Pogon                   |  Haris Plančić                               |   11.1.2025                      | 
-|             1.1.2                    |   Uređena 4. stranica                |  Haris Plančić                               |   18.1.2025                      | 
+|             1.1.2                    |   Uređena 4. stranica: dodao nove entitete u bazi podataka i nove slike dijagrama razreda              |  Haris Plančić                               |   18.1.2025                      | 
