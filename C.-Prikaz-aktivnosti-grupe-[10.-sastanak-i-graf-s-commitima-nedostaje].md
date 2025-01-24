@@ -173,14 +173,16 @@ Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Mark
 * **Teme sastanka**:
      - Manje preinake/popravci na aplikaciji prije deploymenta za prvo ocjenjivanje
 ***
--------------------------------------------- **10. SASTANAK DOPISATI**--------------------------------------------------------
+
 ### 10. sastanak <br/>
 * **Datum**: 13. prosinca 2024. <br/>
 * **Prisustvovali**: Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Marko Subašić, Filip Crnoja <br/>
 * **Teme sastanka**:
+     - Rasprava o dodacima i funkcionalnostima koje  web aplikacija treba sadržavati
+     - Dogovoren raspored poslova tokom praznika
        
 ***
------------------------------------------------------------------------------------------------------------------------------
+
 ### 11. sastanak <br/>
 * **Datum**: 10. siječnja 2025. <br/>
 * **Prisustvovali**: Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Marko Subašić, Filip Crnoja <br/>
@@ -188,7 +190,14 @@ Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Mark
      - Pregled funkcionalnosti koje su članovi tima samostalno razvili tijekom blagdana.
      - Planiranje i raspodjela zadataka za dovršiti prije predaje alfa verzije aplikacije.
 ***
-
+### 12. sastanak <br/>
+* **Datum**: 20. siječnja 2025. <br/>
+* **Prisustvovali**: Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Marko Subašić, Filip Crnoja <br/>
+* **Teme sastanka**:
+     - Rasprava i pregled završnih dodataka web aplikacije
+     - Ispitivanje svih funkcionalnosti web aplikacije
+     - Detaljna razrada github - wikija 
+***
 
 
 
