@@ -196,7 +196,7 @@ Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Mark
 # Tablica aktivnosti
 | Aktivnost                         | Haris Plančić |  Zvonko Čagalj | Sven Sonicki  | Marijan Tadijal |  Roko Peran   | Marko Subašić | Filip Crnoja  |
 | -------------                     | ------------- | -------------  | ------------- | -------------   | ------------- | ------------- | ------------- | 
-| Upravljanje projektom             |  10           | 20              |  -            | -               | -             | -             | -             |
+| Upravljanje projektom             |  10           | 35             |  -            | -               | -             | -             | -             |
 | Opis projektnog zadatka           |  3            | 3              | -             | -               | -             | -             | -             |
 | Funkcionalni zahtjevi             |  10          | -              | -             | -               | -             | -             | -             |
 | Opis pojedinih obrazaca           |  20           | -              | -             | -               | -             | -             | -             |
@@ -205,10 +205,10 @@ Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Mark
 | Opis ostalih zahtjeva             |  1            | 1              | -             | -               | -             | -             | -             |
 | Arhitektura i dizajn sustava      |  -            | -              |  30          | 65               | 40            | 35            | 85              |
 | Baza podataka                     |  -            | -              | 45             | -               | 25            | 6             | -             |
-| Dijagram razreda                  |  3            | 1              | -             | -               | -             | -             | -             |
-| Dijagram stanja                   |  3           | 1              | -             | -               | -             | -             | 20             |
-| Korišten tehnologije i alati      |  15           |5              | -             | -               | 30             | 10             | -             |
-| Ispitivanje programskog rješenja  |  -            | 10              | -             | 10               | 1             | 25             | 1             |
+| Dijagram razreda                  |  3            | 2              | -             | -               | -             | -             | -             |
+| Dijagram stanja                   |  3           | 2              | -             | -               | -             | -             | 20             |
+| Korišten tehnologije i alati      |  15           |10              | -             | -               | 30             | 10             | -             |
+| Ispitivanje programskog rješenja  |  -            | 15              | -             | 10               | 1             | 25             | 1             |
 | Upute za puštanje u pogon         |  1            | -              | -             | -               | 7             | 25             | -             |
 | Dnevnik sastajanja                |  10            | 8              | -             | -               | -             | -             | -             |
 | Dokumentacija baze podataka        |  5            | 10              | 6             | -               | -             | -             | -             |
