@@ -198,20 +198,20 @@ Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Mark
 | -------------                     | ------------- | -------------  | ------------- | -------------   | ------------- | ------------- | ------------- | 
 | Upravljanje projektom             |  10           | 20              |  -            | -               | -             | -             | -             |
 | Opis projektnog zadatka           |  3            | 3              | -             | -               | -             | -             | -             |
-| Funkcionalni zahtjevi             |  8            | -              | -             | -               | -             | -             | -             |
-| Opis pojedinih obrazaca           |  10            | -              | -             | -               | -             | -             | -             |
-| Dijagram obrazaca                 |  2           | 3              | -             | -               | -             | -             | -             |
-| Sekvencijski dijagrami            |  -            | 3              | -             | -               | -             | -             | -             |
+| Funkcionalni zahtjevi             |  10          | -              | -             | -               | -             | -             | -             |
+| Opis pojedinih obrazaca           |  20           | -              | -             | -               | -             | -             | -             |
+| Dijagram obrazaca                 |  10           | 3              | -             | -               | -             | -             | -             |
+| Sekvencijski dijagrami            |  10            | 3              | -             | -               | -             | -             | -             |
 | Opis ostalih zahtjeva             |  1            | 1              | -             | -               | -             | -             | -             |
-| Arhitektura i dizajn sustava      |  -            | -              |  15          | 51               | 20            | 30            | 60              |
-| Baza podataka                     |  -            | -              | 40             | -               | 20             | 6             | -             |
-| Dijagram razreda                  |  -            | 1              | -             | -               | -             | -             | -             |
-| Dijagram stanja                   |  -            | 1              | -             | -               | -             | -             | -             |
-| Korišten tehnologije i alati      |  15           | 10              | -             | -               | 20             | -             | -             |
-| Ispitivanje programskog rješenja  |  -            | -              | -             | 10               | 1             | -             | 1             |
+| Arhitektura i dizajn sustava      |  -            | -              |  30          | 65               | 40            | 35            | 85              |
+| Baza podataka                     |  -            | -              | 45             | -               | 25            | 6             | -             |
+| Dijagram razreda                  |  3            | 1              | -             | -               | -             | -             | -             |
+| Dijagram stanja                   |  3           | 1              | -             | -               | -             | -             | 20             |
+| Korišten tehnologije i alati      |  15           | 20              | -             | -               | 30             | 10             | -             |
+| Ispitivanje programskog rješenja  |  -            | 20              | -             | 10               | 1             | 25             | 1             |
 | Upute za puštanje u pogon         |  1            | -              | -             | -               | 7             | 25             | -             |
 | Dnevnik sastajanja                |  10            | 8              | -             | -               | -             | -             | -             |
-| Dokumentacija baze podataka            |  -            | 10              | 6             | -               | -             | -             | -             |
+| Dokumentacija baze podataka        |  5            | 10              | 6             | -               | -             | -             | -             |
 | Popis literature                  |  2            | 1              | -             | -               | -             | -             | -             |
 
 
