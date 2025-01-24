@@ -19,3 +19,4 @@
 |             1.1.2                    |   Uređena 4. stranica: dodao nove entitete u bazi podataka i nove slike dijagrama razreda              |  Haris Plančić                               |   18.1.2025                      | 
 |             1.1.3                   |   Uređena 5. stranica: dodao nove dijagrame              |  Haris Plančić                               |   20.1.2025                      | 
 |   1.1.4 | Dovršena stranica za ispitivanje, te uređena stranica za puštanje apliakacije u pogon | Zvonko Čagalj | 23.1.2025|
+| 1.1.5 | Dovršena stranica arhitekture sustava | Zvonko Čagalj i Sven Sonicki| 24.1.2025|
