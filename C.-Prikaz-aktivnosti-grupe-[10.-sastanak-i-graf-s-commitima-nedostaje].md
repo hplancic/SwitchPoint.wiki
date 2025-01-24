@@ -207,8 +207,8 @@ Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Mark
 | Baza podataka                     |  -            | -              | 45             | -               | 25            | 6             | -             |
 | Dijagram razreda                  |  3            | 1              | -             | -               | -             | -             | -             |
 | Dijagram stanja                   |  3           | 1              | -             | -               | -             | -             | 20             |
-| Korišten tehnologije i alati      |  15           | 20              | -             | -               | 30             | 10             | -             |
-| Ispitivanje programskog rješenja  |  -            | 20              | -             | 10               | 1             | 25             | 1             |
+| Korišten tehnologije i alati      |  15           |5              | -             | -               | 30             | 10             | -             |
+| Ispitivanje programskog rješenja  |  -            | 10              | -             | 10               | 1             | 25             | 1             |
 | Upute za puštanje u pogon         |  1            | -              | -             | -               | 7             | 25             | -             |
 | Dnevnik sastajanja                |  10            | 8              | -             | -               | -             | -             | -             |
 | Dokumentacija baze podataka        |  5            | 10              | 6             | -               | -             | -             | -             |
