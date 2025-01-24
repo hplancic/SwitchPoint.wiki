@@ -220,7 +220,7 @@ Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Mark
 | Ispitivanje programskog rješenja  |  -            | 15              | -             | 10               | 1             | 25             | 1             |
 | Upute za puštanje u pogon         |  1            | -              | -             | -               | 7             | 25             | -             |
 | Dnevnik sastajanja                |  10            | 8              | -             | -               | -             | -             | -             |
-| Dokumentacija baze podataka        |  5            | 10              | 6             | -               | -             | -             | -             |
+| Dokumentacija baze podataka        |  5            | 10              | 8             | -               | -             | -             | -             |
 | Popis literature                  |  2            | 1              | -             | -               | -             | -             | -             |
 
 
