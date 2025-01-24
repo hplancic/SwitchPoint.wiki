@@ -203,7 +203,7 @@ Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Mark
 | Dijagram obrazaca                 |  10           | 3              | -             | -               | -             | -             | -             |
 | Sekvencijski dijagrami            |  10            | 3              | -             | -               | -             | -             | -             |
 | Opis ostalih zahtjeva             |  1            | 1              | -             | -               | -             | -             | -             |
-| Arhitektura i dizajn sustava      |  -            | -              |  30          | 65               | 40            | 35            | 85              |
+| Arhitektura i dizajn sustava      |  -            | -              |  40          | 75               | 40            | 35            | 85              |
 | Baza podataka                     |  -            | -              | 45             | -               | 25            | 6             | -             |
 | Dijagram razreda                  |  3            | 2              | -             | -               | -             | -             | -             |
 | Dijagram stanja                   |  3           | 2              | -             | -               | -             | -             | 20             |
