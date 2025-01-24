@@ -16,3 +16,4 @@
 |             1.1                    |   Stvoren predložak za pisanje dokumentacije po novim/dodatnim smjernicama profesora Sruka                      |  Haris Plančić                               |   9.1.2025                      | 
 |             1.1.1                    |   Uređena 8. stranica: Upute za puštanje u Pogon                   |  Haris Plančić                               |   11.1.2025                      | 
 |             1.1.2                    |   Uređena 4. stranica: dodao nove entitete u bazi podataka i nove slike dijagrama razreda              |  Haris Plančić                               |   18.1.2025                      | 
+|             1.1.3                   |   Uređena 5. stranica: dodao nove dijagrame              |  Haris Plančić                               |   20.1.2025                      | 
