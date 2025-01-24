@@ -198,8 +198,8 @@ Zvonko Čagalj, Sven Sonicki, Marijan Tadijal, Haris Plančić, Roko Peran, Mark
      - Ispitivanje svih funkcionalnosti web aplikacije
      - Detaljna razrada github - wikija 
 ***
-
-
+# Dijagram pregleda promjena
+![dijagram pregleda promjena](https://github.com/hplancic/SwitchPoint/blob/DEVDOC/dokumentacija/slike/promjene_commiti.png)
 
 ***
 # Tablica aktivnosti
